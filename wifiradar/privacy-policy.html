@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — WifiRadar</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f5f7;
+      --surface: #ffffff;
+      --text: #111318;
+      --muted: #646c79;
+      --border: #e2e6ec;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0f12;
+        --surface: #17191e;
+        --text: #f3f4f6;
+        --muted: #949ba8;
+        --border: #2c303a;
+        --accent: #4f8bff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 20px 64px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .back {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 28px;
+      letter-spacing: -0.02em;
+      margin: 0 0 6px;
+    }
+    .updated {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+    h2 {
+      font-size: 17px;
+      margin: 28px 0 8px;
+      letter-spacing: -0.01em;
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li + li { margin-top: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      padding: 2px 5px;
+      border-radius: 5px;
+      background: rgba(100, 108, 121, 0.14);
+    }
+    @media (max-width: 600px) {
+      main { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/">← Veron Apps</a>
+    <h1>Privacy Policy for WifiRadar</h1>
+    <p class="updated">Last updated: December 18, 2026</p>
+
+    <p>
+      WifiRadar is a local network diagnostic utility that helps you discover and inspect devices connected to your current Wi-Fi network.
+      <strong>All Wi-Fi scanning runs strictly on your device.</strong>
+      We do not operate our own servers and do not collect or receive your Wi-Fi network names, IP addresses, MAC addresses, discovered device lists, or custom device labels.
+    </p>
+    <p>WifiRadar is free and supported by <strong>Google AdMob</strong> ads.</p>
+
+    <h2>1. Network Data We Never Collect or Share</h2>
+    <p>WifiRadar does <strong>not</strong> send any of the following local network data to us or to third-party advertising SDKs:</p>
+    <ul>
+      <li>Wi-Fi network names (SSIDs), BSSIDs, or local LAN IP addresses</li>
+      <li>Discovered device lists, MAC addresses, hostnames, open ports, or manufacturer lookups</li>
+      <li>Custom device names, trust labels, or custom subnet preferences</li>
+    </ul>
+
+    <h2>2. Advertising (Google AdMob) &amp; Consent</h2>
+    <p>
+      WifiRadar uses the <strong>Google Mobile Ads SDK (AdMob)</strong> to display an anchored banner ad and a native ad card below the discovered device list,
+      and Google's <strong>User Messaging Platform (UMP) SDK</strong> to obtain and manage privacy consent where required by law (for example, in the EEA, UK, and applicable US states).
+    </p>
+    <p>To serve ads, prevent fraud, and measure ad performance, Google AdMob may automatically collect and share:</p>
+    <ul>
+      <li><strong>Device or other IDs</strong> (such as the Android Advertising ID)</li>
+      <li><strong>Approximate location</strong> (inferred from your public IP address, never from GPS)</li>
+      <li><strong>App interactions</strong> (such as ad impressions, taps, and launches)</li>
+      <li><strong>Diagnostics / crash logs</strong> related to ad delivery and SDK performance</li>
+    </ul>
+    <p>
+      All data transmitted by the Google Mobile Ads SDK is encrypted in transit using HTTPS/TLS.
+      For details on how Google processes data, see
+      <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>
+      and
+      <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>.
+    </p>
+    <p>
+      Where privacy regulations apply, you can review or withdraw your ad consent at any time via
+      <strong>Subnet settings → Local data → Privacy choices</strong>.
+      You can also reset or delete your Android Advertising ID in your device's
+      <strong>Settings → Google → Ads</strong> (or <strong>Privacy → Ads</strong>).
+    </p>
+
+    <h2>3. Permissions &amp; How They Are Used</h2>
+    <ul>
+      <li><strong>Network &amp; Wi-Fi State</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>): Used on-device to read your active Wi-Fi IP/subnet configuration and send local discovery probes (ICMP, TCP, mDNS, SSDP, NetBIOS) on your LAN, and by Google AdMob to load ads.</li>
+      <li><strong>Location</strong> (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) — Optional: Android requires Location permission only if you choose to let the app display your connected Wi-Fi network's SSID name. WifiRadar does <strong>not</strong> record, store, transmit, or pass GPS or physical location coordinates to any ad SDK, and all network scanning features work normally if you deny Location permission.</li>
+      <li><strong>Foreground Service &amp; Notifications</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>POST_NOTIFICATIONS</code>) — Optional: Keeps a user-initiated scan running if you switch apps and displays a local progress notification with a Stop control.</li>
+      <li><strong>Advertising ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>): Declared by the Google Mobile Ads SDK for ad delivery, frequency capping, and fraud prevention.</li>
+    </ul>
+
+    <h2>4. Local Storage &amp; Backups</h2>
+    <p>
+      Custom device labels, trust flags, subnet preferences, and the most recent scan cache for the active subnet are stored locally in private app preferences (<code>wifiradar_device_meta</code>).
+      Cloud backup and device transfer of this preference file are explicitly disabled in the app's Android backup and data extraction rules.
+      Manufacturer lookups run completely offline against a bundled IEEE OUI prefix table (<code>assets/oui.txt</code>).
+      You can clear cached scan history or reset saved device labels at any time in
+      <strong>Subnet settings → Local data</strong>, and uninstalling WifiRadar removes all locally stored data.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>WifiRadar is not directed at children under 13 and does not knowingly collect personal information from children.</p>
+
+    <h2>6. Contact</h2>
+    <p>
+      For privacy questions or support regarding WifiRadar, contact:
+      <a href="mailto:veronapps@gmail.com">veronapps@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>

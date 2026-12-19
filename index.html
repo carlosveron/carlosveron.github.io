@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veron Apps</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f5f7;
+      --surface: #ffffff;
+      --text: #111318;
+      --muted: #646c79;
+      --border: #e2e6ec;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0f12;
+        --surface: #17191e;
+        --text: #f3f4f6;
+        --muted: #949ba8;
+        --border: #2c303a;
+        --accent: #4f8bff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 48px 20px;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 28px;
+      letter-spacing: -0.02em;
+      margin: 0 0 6px;
+    }
+    p.lead {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px;
+      text-decoration: none;
+      color: inherit;
+      gap: 12px;
+    }
+    .row + .row {
+      border-top: 1px solid var(--border);
+    }
+    .row:hover {
+      background: rgba(37, 99, 235, 0.05);
+    }
+    .title {
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .link-label {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Veron Apps</h1>
+    <p class="lead">Support and privacy policies for Veron Apps on Google Play.</p>
+
+    <div class="card">
+      <a class="row" href="/wifiradar/privacy-policy.html">
+        <div>
+          <div class="title">WifiRadar</div>
+          <div class="sub">Local Wi-Fi device scanner &amp; reachability diagnostics</div>
+        </div>
+        <span class="link-label">Privacy Policy</span>
+      </a>
+    </div>
+
+    <footer>
+      Support: <a href="mailto:veronapps@gmail.com">veronapps@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
