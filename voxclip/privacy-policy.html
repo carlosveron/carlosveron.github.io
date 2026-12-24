@@ -97,47 +97,74 @@
 
     <p>
       VoxClip is a text-to-speech studio that generates natural voice clips <strong>100% offline on your Android device</strong>.
-      We do not operate our own servers, require accounts, run analytics or crash trackers, or show advertisements.
+      We do not operate our own servers, require accounts, or collect your scripts or generated audio.
     </p>
+    <p>VoxClip is free and supported by <strong>Google AdMob</strong> ads.</p>
 
-    <h2>1. Data We Never Collect or Share</h2>
-    <p>VoxClip does <strong>not</strong> collect, transmit, or share any of the following:</p>
+    <h2>1. Content Data We Never Collect or Share</h2>
+    <p>VoxClip does <strong>not</strong> send any of the following to us or to third-party advertising SDKs:</p>
     <ul>
       <li>Text scripts you type, paste, import, or share into VoxClip</li>
       <li>Multi-speaker conversations, voice selections, speed settings, or voice mixes</li>
       <li>Custom pronunciation overrides and saved studio drafts</li>
       <li>Generated <code>.wav</code>, <code>.m4a</code>, or <code>.srt</code> audio and subtitle files</li>
-      <li>Personal identifiers, account details, usage analytics, or advertising IDs</li>
     </ul>
 
-    <h2>2. User-Initiated Network Requests</h2>
+    <h2>2. Advertising (Google AdMob) &amp; Consent</h2>
     <p>
-      All speech synthesis runs strictly on-device. VoxClip enforces HTTPS (<code>usesCleartextTraffic="false"</code>) and only connects to the internet when <strong>you</strong> explicitly ask it to:
+      VoxClip uses the <strong>Google Mobile Ads SDK (AdMob)</strong> to display an anchored adaptive banner ad and a native ad card below your clips list,
+      and Google's <strong>User Messaging Platform (UMP) SDK</strong> to obtain and manage privacy consent where required by law (for example, in the EEA, UK, and applicable US states).
+    </p>
+    <p>To serve ads, prevent fraud, and measure ad performance, Google AdMob may automatically collect and share:</p>
+    <ul>
+      <li><strong>Device or other IDs</strong> (such as the Android Advertising ID)</li>
+      <li><strong>Approximate location</strong> (inferred from your public IP address, never from GPS)</li>
+      <li><strong>App interactions</strong> (such as ad impressions, taps, and launches)</li>
+      <li><strong>Diagnostics / crash logs</strong> related to ad delivery and SDK performance</li>
+    </ul>
+    <p>
+      All data transmitted by the Google Mobile Ads SDK is encrypted in transit using HTTPS/TLS.
+      For details on how Google processes data, see
+      <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>
+      and
+      <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>.
+    </p>
+    <p>
+      Where privacy regulations apply, you can review or withdraw your ad consent at any time via
+      <strong>Settings → Privacy &amp; licenses → Privacy choices</strong>.
+      You can also reset or delete your Android Advertising ID in your device's
+      <strong>Settings → Google → Ads</strong> (or <strong>Privacy → Ads</strong>).
+    </p>
+
+    <h2>3. User-Initiated Network Requests</h2>
+    <p>
+      All speech synthesis runs strictly on-device. VoxClip enforces HTTPS (<code>usesCleartextTraffic="false"</code>) and connects for non-ad purposes only when <strong>you</strong> explicitly ask it to:
     </p>
     <ul>
       <li><strong>Download a voice pack:</strong> When you tap <strong>Get</strong> or <strong>Quick start</strong>, VoxClip downloads open-source neural voice pack files directly from Hugging Face (<code>huggingface.co</code>).</li>
       <li><strong>Import a web article:</strong> When you paste a web link and tap <strong>Get text from link</strong>, VoxClip fetches that page directly over HTTPS to extract readable text locally on your device.</li>
-      <li><strong>In-app review prompt (Google Play installs only):</strong> After several exports, VoxClip may ask Google Play's In-App Review API whether to display the standard Play Store rating dialog. This flow is handled directly by Google Play Services.</li>
+      <li><strong>In-app review prompt (Google Play installs only):</strong> After several exports, VoxClip may ask Google Play's In-App Review API whether to display the standard Play Store rating dialog.</li>
     </ul>
 
-    <h2>3. Permissions &amp; How They Are Used</h2>
+    <h2>4. Permissions &amp; How They Are Used</h2>
     <ul>
-      <li><strong>Internet</strong> (<code>INTERNET</code>): Used strictly for the user-initiated voice pack downloads and web article imports described above.</li>
+      <li><strong>Network State &amp; Internet</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): Used for user-initiated voice pack downloads, article imports, and Google AdMob ad delivery.</li>
       <li><strong>Foreground Service &amp; Notifications</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>, <code>POST_NOTIFICATIONS</code>) — Optional: Keeps a user-initiated voice pack download or long audio generation running if you leave the app, with a local progress notification and a Cancel action.</li>
+      <li><strong>Advertising ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>): Declared by the Google Mobile Ads SDK for ad delivery, frequency capping, and fraud prevention.</li>
     </ul>
     <p>
       VoxClip does <strong>not</strong> request microphone, camera, contacts, location, phone, or broad external storage permissions.
     </p>
 
-    <h2>4. Local Storage, Exports &amp; Backups</h2>
+    <h2>5. Local Storage, Exports &amp; Backups</h2>
     <ul>
       <li><strong>App-private storage:</strong> Downloaded voice packs (<code>models/</code>), generated clips (<code>clips/</code>), temporary export caches (<code>exports/</code>), drafts (<code>studio_draft.json</code>), voice preferences, and custom pronunciation overrides remain strictly inside VoxClip's private app storage.</li>
       <li><strong>Exports:</strong> Only when you tap <strong>Export</strong>, <strong>Save as…</strong>, or <strong>Share</strong>, VoxClip copies the audio (and optional <code>.srt</code> subtitles) into <code>Downloads/VoxClip/&lt;clip_name&gt;_&lt;timestamp&gt;/</code> or the folder/app you choose.</li>
       <li><strong>Android Auto Backup:</strong> VoxClip explicitly excludes <code>models/</code>, <code>clips/</code>, and <code>exports/</code> from Android cloud backup and device transfer rules.</li>
-      <li><strong>Deletion:</strong> You can delete individual clips or voice packs inside the app at any time. Uninstalling VoxClip removes all app-private data (any files you previously exported to <code>Downloads/VoxClip/</code> remain in your Downloads folder until you delete them).</li>
+      <li><strong>Deletion:</strong> You can delete individual clips or voice packs inside the app at any time. Uninstalling VoxClip removes all app-private data (any files previously exported to <code>Downloads/VoxClip/</code> remain in your Downloads folder until you delete them).</li>
     </ul>
 
-    <h2>5. Open-Source Models &amp; Licenses</h2>
+    <h2>6. Open-Source Models &amp; Licenses</h2>
     <p>VoxClip only downloads permissively licensed, commercial-safe open-source models and libraries:</p>
     <ul>
       <li><strong>KittenML</strong> (Kitten-TTS 2 Pico / Nano / Mini) — Apache-2.0</li>
@@ -149,10 +176,10 @@
       Full attributions are also available inside the app under <strong>Settings → Privacy &amp; licenses</strong>.
     </p>
 
-    <h2>6. Children's Privacy</h2>
+    <h2>7. Children's Privacy</h2>
     <p>VoxClip is not directed at children under 13 and does not knowingly collect personal information from children.</p>
 
-    <h2>7. Contact</h2>
+    <h2>8. Contact</h2>
     <p>
       For privacy questions or support regarding VoxClip, contact:
       <a href="mailto:veronapps@gmail.com">veronapps@gmail.com</a>
