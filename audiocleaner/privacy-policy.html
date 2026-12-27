@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Audio Cleaner</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f5f7;
+      --surface: #ffffff;
+      --text: #111318;
+      --muted: #646c79;
+      --border: #e2e6ec;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0f12;
+        --surface: #17191e;
+        --text: #f3f4f6;
+        --muted: #949ba8;
+        --border: #2c303a;
+        --accent: #4f8bff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 20px 64px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .back {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 28px;
+      letter-spacing: -0.02em;
+      margin: 0 0 6px;
+    }
+    .updated {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+    h2 {
+      font-size: 17px;
+      margin: 28px 0 8px;
+      letter-spacing: -0.01em;
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li + li { margin-top: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      padding: 2px 5px;
+      border-radius: 5px;
+      background: rgba(100, 108, 121, 0.14);
+    }
+    @media (max-width: 600px) {
+      main { padding: 26px 20px; }
+      h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/">← Veron Apps</a>
+    <h1>Privacy Policy for Audio Cleaner</h1>
+    <p class="updated">Last updated: December 26, 2026</p>
+
+    <p>
+      Audio Cleaner removes background noise from voice recordings and videos <strong>100% offline on your Android device</strong>.
+      We do not operate our own servers, require accounts, or upload your audio or video files anywhere.
+    </p>
+    <p>Audio Cleaner is free and supported by <strong>Google AdMob</strong> ads.</p>
+
+    <h2>1. Media &amp; Content Data We Never Collect or Share</h2>
+    <p>Audio Cleaner processes everything locally and does <strong>not</strong> send any of the following to us or to third-party advertising SDKs:</p>
+    <ul>
+      <li>Voice recordings, WhatsApp voice notes, podcasts, or music files you open or share into Audio Cleaner</li>
+      <li>Videos you open or share into Audio Cleaner, or their extracted frames and thumbnails</li>
+      <li>Cleaned audio waveforms, volume measurements, or exported <code>.m4a</code>, <code>.wav</code>, and <code>.mp4</code> files</li>
+      <li>Noise reduction strength, quality mode, or audio balancing settings</li>
+    </ul>
+
+    <h2>2. Advertising (Google AdMob) &amp; Consent</h2>
+    <p>
+      Audio Cleaner uses the <strong>Google Mobile Ads SDK (AdMob)</strong> to display a native ad card below your workspace,
+      and Google's <strong>User Messaging Platform (UMP) SDK</strong> to obtain and manage privacy consent where required by law (for example, in the EEA, UK, and applicable US states).
+    </p>
+    <p>To serve ads, prevent fraud, and measure ad performance, Google AdMob may automatically collect and share:</p>
+    <ul>
+      <li><strong>Device or other IDs</strong> (such as the Android Advertising ID)</li>
+      <li><strong>Approximate location</strong> (inferred from your public IP address, never from GPS)</li>
+      <li><strong>App interactions</strong> (such as ad impressions, taps, and launches)</li>
+      <li><strong>Diagnostics / crash logs</strong> related to ad delivery and SDK performance</li>
+    </ul>
+    <p>
+      All data transmitted by the Google Mobile Ads SDK is encrypted in transit using HTTPS/TLS.
+      For details on how Google processes data, see
+      <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>
+      and
+      <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>.
+    </p>
+    <p>
+      Where privacy regulations apply, you can review or withdraw your ad consent at any time via
+      <strong>Settings → Ad privacy options</strong> inside the app.
+      You can also reset or delete your Android Advertising ID in your device's
+      <strong>Settings → Google → Ads</strong> (or <strong>Privacy → Ads</strong>).
+    </p>
+
+    <h2>3. Permissions &amp; How They Are Used</h2>
+    <ul>
+      <li><strong>Internet &amp; Network State</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): Used exclusively by the Google Mobile Ads and UMP SDKs to load ads and manage privacy consent. All audio and video cleanup runs strictly on-device.</li>
+      <li><strong>Foreground Service, Wake Lock &amp; Notifications</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PROCESSING</code>, <code>WAKE_LOCK</code>, <code>POST_NOTIFICATIONS</code>) — Optional: Keeps long user-initiated audio and video cleanup jobs running in the background with a local progress notification, cancel action, and completion alert.</li>
+      <li><strong>Legacy Storage Write</strong> (<code>WRITE_EXTERNAL_STORAGE</code>, Android 8–9 only): Used solely to save cleaned files you choose to export on older Android versions. On Android 10+, files are saved via scoped MediaStore without broad storage access.</li>
+      <li><strong>Advertising ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>): Declared by the Google Mobile Ads SDK for ad delivery, frequency capping, and fraud prevention.</li>
+    </ul>
+    <p>
+      Audio Cleaner does <strong>not</strong> request microphone, camera, contacts, location, phone, or broad external storage permissions.
+    </p>
+
+    <h2>4. Local Storage, Exports &amp; Backups</h2>
+    <ul>
+      <li><strong>Temporary working cache:</strong> Audio Cleaner stores temporary decoded audio and preview files strictly inside its private app cache while you preview and adjust settings. Stale caches are cleaned up automatically.</li>
+      <li><strong>Exports:</strong> Only when you tap <strong>Save</strong> or <strong>Share</strong>, Audio Cleaner writes the cleaned output to <code>Music/AudioCleaner/</code> (audio) or <code>Movies/AudioCleaner/</code> (video) or shares it with the app you choose.</li>
+      <li><strong>Android Auto Backup:</strong> Audio Cleaner disables Android cloud backup and device transfer (<code>allowBackup="false"</code>) so temporary media caches never leave your device.</li>
+      <li><strong>Deletion:</strong> Uninstalling Audio Cleaner removes all app-private files and caches immediately. Files you previously saved to <code>Music/AudioCleaner/</code> or <code>Movies/AudioCleaner/</code> remain in those folders until you delete them.</li>
+    </ul>
+
+    <h2>5. Open-Source Models &amp; Libraries</h2>
+    <p>Audio Cleaner bundles permissively licensed open-source software and on-device speech enhancement models:</p>
+    <ul>
+      <li><strong>sherpa-onnx</strong> &amp; <strong>ONNX Runtime</strong> — Apache-2.0 / MIT</li>
+      <li><strong>GTCRN</strong> speech enhancement model — MIT</li>
+      <li><strong>DeepFilterNet</strong> speech enhancement model — Apache-2.0 / MIT</li>
+      <li><strong>AndroidX Media3 (ExoPlayer)</strong> — Apache-2.0</li>
+      <li><strong>dr_mp3</strong> — Public Domain / MIT-0</li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Audio Cleaner is not directed at children under 13 and does not knowingly collect personal information from children.</p>
+
+    <h2>7. Contact</h2>
+    <p>
+      For privacy questions or support regarding Audio Cleaner, contact:
+      <a href="mailto:veronapps@gmail.com">veronapps@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
