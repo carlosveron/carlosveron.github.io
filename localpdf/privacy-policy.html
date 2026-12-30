@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — LocalPDF</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f5f7;
+      --surface: #ffffff;
+      --text: #111318;
+      --muted: #646c79;
+      --border: #e2e6ec;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0f12;
+        --surface: #17191e;
+        --text: #f3f4f6;
+        --muted: #949ba8;
+        --border: #2c303a;
+        --accent: #4f8bff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 20px 64px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .back {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: 28px;
+      letter-spacing: -0.02em;
+      margin: 0 0 6px;
+    }
+    .updated {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+    h2 {
+      font-size: 17px;
+      margin: 28px 0 8px;
+      letter-spacing: -0.01em;
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li + li { margin-top: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      padding: 2px 5px;
+      border-radius: 5px;
+      background: rgba(100, 108, 121, 0.14);
+    }
+    @media (max-width: 600px) {
+      main { padding: 26px 20px; }
+      h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/">← Veron Apps</a>
+    <h1>Privacy Policy for LocalPDF</h1>
+    <p class="updated">Effective date: December 30, 2026 · Package: <code>com.carlosveron.localpdf</code> · Developer: Veron Apps (Carlos Veron)</p>
+
+    <p>
+      LocalPDF is an offline-first PDF editor, scanner, and reader that processes all documents <strong>100% locally on your Android device</strong>.
+      We do not operate our own servers, require accounts or login, or upload your PDFs, photos, or scans anywhere.
+    </p>
+    <p>LocalPDF is free and supported by <strong>Google AdMob</strong> native ads when online. The PDF reader, annotator, and page reorder screens stay ad-free.</p>
+
+    <h2>1. Documents &amp; Content We Never Collect or Share</h2>
+    <p>All PDF manipulation runs strictly on-device. LocalPDF does <strong>not</strong> collect, upload, sell, or share any of the following:</p>
+    <ul>
+      <li>PDF documents you open, merge, split, compress, rotate, reorder, watermark, number, or export</li>
+      <li>Photos, JPG/PNG images, extracted images, or document scans</li>
+      <li>OCR text extracted on-device from scanned documents</li>
+      <li>Annotations, highlights, ink drawings, handwritten e-signatures, or PDF passwords</li>
+      <li>Your recent-file history stored locally in the app database</li>
+    </ul>
+
+    <h2>2. Advertising (Google AdMob) &amp; Consent</h2>
+    <p>
+      LocalPDF uses the <strong>Google Mobile Ads SDK (AdMob)</strong> to display up to two restrained native ad placements
+      (mid-scroll on the Home screen and after completing a PDF tool), and Google's <strong>User Messaging Platform (UMP) SDK</strong>
+      to obtain and manage privacy consent where required by law (including the EEA, UK, Switzerland, and applicable US states).
+    </p>
+    <p>To serve ads, prevent fraud, and measure ad performance, Google AdMob may automatically collect and share:</p>
+    <ul>
+      <li><strong>Device or other IDs</strong> (such as the Android Advertising ID and App Set ID)</li>
+      <li><strong>Approximate location</strong> (inferred from your public IP address, never from GPS)</li>
+      <li><strong>App interactions</strong> (such as ad impressions, taps, and app launches)</li>
+      <li><strong>Crash logs &amp; diagnostics</strong> related to ad delivery and SDK performance</li>
+    </ul>
+    <p>
+      All data transmitted by the Google Mobile Ads and UMP SDKs is encrypted in transit using HTTPS/TLS.
+      For details on how Google handles data, see
+      <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a>,
+      <a href="https://policies.google.com/technologies/ads" rel="noopener">Google Advertising Technologies</a>, and
+      <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>.
+    </p>
+    <p>
+      Where privacy regulations apply, you can review or withdraw your ad consent at any time inside LocalPDF via
+      <strong>Shield icon (Privacy &amp; ads) → Ad privacy options</strong>.
+      You can also reset or delete your Android Advertising ID in your device's
+      <strong>Settings → Google → Ads</strong> (or <strong>Privacy → Ads</strong>).
+    </p>
+
+    <h2>3. Google Play Services &amp; On-Device ML Kit</h2>
+    <p>
+      LocalPDF uses <strong>Google ML Kit Document Scanner</strong> and <strong>Google ML Kit Text Recognition (OCR)</strong> via Google Play services.
+      Document scanning and OCR run locally on your device — your images, scans, and recognized text are not sent to developer or Google servers.
+      Google Play services and ML Kit may transmit minimal encrypted diagnostic and device/app metadata (such as device model, OS version,
+      app version, and per-installation diagnostic ID) solely for API reliability and on-device model delivery.
+    </p>
+
+    <h2>4. Permissions &amp; How They Are Used</h2>
+    <ul>
+      <li><strong>Internet &amp; Network State</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): Used exclusively by the Google Mobile Ads and UMP SDKs (and optional ML Kit model delivery) when online. All PDF tools work offline.</li>
+      <li><strong>Advertising ID</strong> (<code>com.google.android.gms.permission.AD_ID</code>): Declared by the Google Mobile Ads SDK for ad delivery, analytics, and fraud prevention.</li>
+      <li><strong>Wake Lock</strong> (<code>WAKE_LOCK</code>): Used by AndroidX WorkManager / Google Play services to complete background jobs reliably.</li>
+    </ul>
+    <p>
+      LocalPDF does <strong>not</strong> request broad storage permissions (<code>READ_MEDIA_*</code>, <code>READ/WRITE_EXTERNAL_STORAGE</code>, <code>MANAGE_EXTERNAL_STORAGE</code>),
+      camera permission (scanning uses the system-managed ML Kit Document Scanner UI), microphone, contacts, GPS location, or foreground service permissions.
+    </p>
+
+    <h2>5. Local Storage, Backups &amp; Deletion</h2>
+    <ul>
+      <li><strong>Exports:</strong> Files you save are written via Android Scoped Storage / MediaStore to <code>Downloads/LocalPDF/</code> (or to the folder you choose with the system file picker).</li>
+      <li><strong>Local caches &amp; history:</strong> Page thumbnails, temporary processing files, and recent-file history remain inside the app's private storage on your device.</li>
+      <li><strong>Android Auto Backup disabled:</strong> LocalPDF sets <code>allowBackup="false"</code> so local history and temporary caches are not backed up to cloud storage or transferred off-device.</li>
+      <li><strong>Deletion:</strong> We store no user data on our servers. You can remove recent-file entries inside the app, clear app storage in Android Settings, or uninstall LocalPDF to erase all app-private files immediately. Exported files remain in <code>Downloads/LocalPDF/</code> until you delete them.</li>
+    </ul>
+
+    <h2>6. Open-Source Libraries</h2>
+    <p>
+      LocalPDF incorporates permissively licensed open-source software, including <strong>PdfBox-Android / Apache PDFBox</strong> (Apache 2.0),
+      <strong>Bouncy Castle</strong> (MIT-style), <strong>AndroidX / Jetpack</strong> (Apache 2.0), <strong>Material Components</strong> (Apache 2.0),
+      <strong>Kotlin &amp; Kotlinx</strong> (Apache 2.0), <strong>Google Guava</strong> (Apache 2.0), and <strong>Checker Framework Qualifiers</strong> (MIT).
+      Full copyright notices and license texts are available inside the app under <strong>Privacy &amp; ads → Open-source licenses</strong>.
+    </p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>LocalPDF is not directed at children under 13 and does not knowingly collect personal information from children under 13.</p>
+
+    <h2>8. Changes &amp; Contact</h2>
+    <p>
+      If we update this privacy policy, we will post the revised version on this page with an updated effective date.
+      For privacy questions or support regarding LocalPDF, contact:
+      <a href="mailto:veronapps@gmail.com">veronapps@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
